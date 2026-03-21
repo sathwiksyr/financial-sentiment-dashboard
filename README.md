@@ -14,7 +14,7 @@ sentiment-dashboard/
 └── data/                 # Generated CSV files (gitignored)
 
 ## Dashboard
-[View Live Tableau Dashboard](paste_your_tableau_public_link_here)
+[View Live Tableau Dashboard](https://public.tableau.com/app/profile/sanka.yuga.raghu.sathwik/viz/Book1_17740665069080/Dashboard1?publish=yes)
 
 ## How to Run
 1. Clone the repo
