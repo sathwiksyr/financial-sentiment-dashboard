@@ -43,7 +43,7 @@ This project builds an end-to-end automated pipeline that:
 
 ## 📊 Live Dashboard
 
-🔗 [View on Tableau Public](https://public.tableau.com/your-link-here)
+🔗 [View on Tableau Public](https://public.tableau.com/app/profile/sanka.yuga.raghu.sathwik/viz/Book1_17740665069080/Dashboard1?publish=yes)
 
 ### Dashboard Views
 - **Sentiment by Company** — Bar chart comparing average sentiment across all 5 companies
